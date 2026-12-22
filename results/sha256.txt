@@ -1,0 +1,6 @@
+8afc35125bf6e6fe10ea4ae74bd2b027345f4b93d5aa4d5b1605f3318263c87a  domyn-small-v1.0-bf16.gguf
+6699d84dd8ddcc2813f59e0eea70f271d2fb2a818297e2a7284baf34d4b1072b  domyn-small-v1.0-Q4_K_M.gguf
+051ee54e5ac1972d0a0fb46f77a582dd228c2c18b0ec4c2fda562314d174dc31  domyn-small-v1.0-Q8_0.gguf
+-rw-rw-r-- 1 claude claude 19647398592 Dec 22 20:33 domyn-small-v1.0-bf16.gguf
+-rw-rw-r-- 1 claude claude  6176809248 Dec 22 20:36 domyn-small-v1.0-Q4_K_M.gguf
+-rw-rw-r-- 1 claude claude 10446151968 Dec 22 20:40 domyn-small-v1.0-Q8_0.gguf

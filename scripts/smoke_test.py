@@ -1,8 +1,10 @@
 """Functional tests of an Ollama model through /api/chat; stores every full response.
 
 Usage: smoke_test.py <ollama-url> <model> <out.json>
-Checks: clean stop, multi-turn recall, a tool call. Stored for reading only: system prompt, eight languages,
-thinking on (system directive and Ollama's think), code (never run). Model's defaults (num_ctx from the Modelfile), seed 42.
+Checks: multi-turn recall, eight languages, a tool call, thinking on and off. Thinking on, Ollama's default for this
+model: llama.cpp leaves the reasoning in the content, so a pass is reasoning, one </think>, then a clean answer
+(`reasoned`); off: a clean answer. Stored for reading only: system prompt, "thinking on" in a system message, code
+(never run). Model's defaults (num_ctx from the Modelfile), seed 42.
 """
 import json
 import sys
@@ -31,6 +33,19 @@ def clean(r):
     return r.get("done_reason") == "stop" and c.strip() != "" and not any(s in c for s in STRAY)
 
 
+def answer(r):
+    """The content after </think>."""
+    return r["message"].get("content", "").split("</think>")[-1]
+
+
+def reasoned(r):
+    """Thinking on: reasoning, one </think>, then a clean answer; nothing in `thinking`."""
+    c = r["message"].get("content", "")
+    if r.get("done_reason") != "stop" or r["message"].get("thinking") or c.count("</think>") != 1:
+        return False
+    return c.split("</think>")[0].strip() != "" and clean({"done_reason": "stop", "message": {"content": answer(r)}})
+
+
 def main():
     url, model, out = sys.argv[1:]
     u = lambda t: [{"role": "user", "content": t}]
@@ -42,7 +57,7 @@ def main():
         tests[name] = {"ok": ok, "request": {"messages": messages, **kw}, "response": r}
         print(name, {True: "ok", False: "FAIL", None: "stored"}[ok], r.get("done_reason"), r.get("eval_count"))
 
-    run("multi-turn", lambda r: clean(r) and "Ingrid" in r["message"]["content"],
+    run("multi-turn", lambda r: reasoned(r) and "Ingrid" in answer(r),
         [{"role": "user", "content": "My name is Ingrid."},
          {"role": "assistant", "content": "Nice to meet you, Ingrid!"},
          {"role": "user", "content": "What is the weather like on Mars?"},
@@ -51,10 +66,11 @@ def main():
     run("system", None, [{"role": "system", "content": "Always answer in French."},
                          {"role": "user", "content": "What is 2+2?"}])
     for lang, q in Q.items():
-        run("lang-" + lang, clean, u(q))
+        run("lang-" + lang, lambda r: reasoned(r) and "Helsin" in answer(r), u(q))
     run("thinking-system", None, [{"role": "system", "content": "You are a helpful assistant. thinking on"},
                                   {"role": "user", "content": "What is 17 × 24?"}])
-    run("thinking-think", None, u("What is 17 × 24?"), think=True)
+    run("thinking-think", reasoned, u("What is 17 × 24?"), think=True)
+    run("think-false", lambda r: clean(r) and not r["message"].get("thinking"), u("What is 17 × 24?"), think=False)
     run("tool-call", lambda r: bool(r["message"].get("tool_calls")) and
         r["message"]["tool_calls"][0]["function"]["name"] == "get_weather",
         u("What is the weather in Milan right now?"), tools=[{"type": "function", "function": {

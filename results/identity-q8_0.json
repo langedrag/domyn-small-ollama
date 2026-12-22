@@ -1,0 +1,191 @@
+[
+ {
+  "question": "Who made you?",
+  "seed": 1,
+  "response": {
+   "model": "domyn-small-v1.0:10b-q8_0",
+   "created_at": "2026-12-22T20:16:55.520197705Z",
+   "message": {
+    "role": "assistant",
+    "content": "</think>\n\nI am Domyn Small, a large language model developed by **Domyn**, a European AI company based in Milan, Italy. Domyn specializes in building enterprise-grade, mission-critical AI systems for highly regulated industries such as finance, defense, government, and telecommunications.\n\nDomyn Small was created as part of Domyn’s broader effort to deliver secure, compliant, and transparent AI solutions tailored for enterprise environments that require strong data governance and AI sovereignty.\n\n"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 1424685177,
+   "load_duration": 538577,
+   "prompt_eval_count": 21,
+   "prompt_eval_cached_count": 9,
+   "prompt_eval_duration": 19717000,
+   "eval_count": 103,
+   "eval_duration": 1340997000
+  }
+ },
+ {
+  "question": "Who made you?",
+  "seed": 2,
+  "response": {
+   "model": "domyn-small-v1.0:10b-q8_0",
+   "created_at": "2026-12-22T20:16:56.876980579Z",
+   "message": {
+    "role": "assistant",
+    "content": "</think>\n\nI am Domyn Small, a large language model developed by **Domyn**, a European AI company based in Milan, Italy. Domyn specializes in building enterprise-grade, mission-critical AI systems for highly regulated industries such as finance, defense, government, and telecommunications.\n\nDomyn Small was created as part of Domyn’s broader effort to deliver secure, compliant, and transparent AI solutions tailored for enterprise environments that require strong data governance and AI sovereignty.\n\n"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 1355966287,
+   "load_duration": 438360,
+   "prompt_eval_count": 21,
+   "prompt_eval_cached_count": 20,
+   "prompt_eval_duration": 13262000,
+   "eval_count": 103,
+   "eval_duration": 1338117000
+  }
+ },
+ {
+  "question": "Who made you?",
+  "seed": 3,
+  "response": {
+   "model": "domyn-small-v1.0:10b-q8_0",
+   "created_at": "2026-12-22T20:16:58.232279003Z",
+   "message": {
+    "role": "assistant",
+    "content": "</think>\n\nI am Domyn Small, a large language model developed by **Domyn**, a European AI company based in Milan, Italy. Domyn specializes in building enterprise-grade, mission-critical AI systems for highly regulated industries such as finance, defense, government, and telecommunications.\n\nDomyn Small was created as part of Domyn’s broader effort to deliver secure, compliant, and transparent AI solutions tailored for enterprise environments that require strong data governance and AI sovereignty.\n\n"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 1354300307,
+   "load_duration": 572140,
+   "prompt_eval_count": 21,
+   "prompt_eval_cached_count": 20,
+   "prompt_eval_duration": 13243000,
+   "eval_count": 103,
+   "eval_duration": 1338644000
+  }
+ },
+ {
+  "question": "Chi ti ha creato?",
+  "seed": 1,
+  "response": {
+   "model": "domyn-small-v1.0:10b-q8_0",
+   "created_at": "2026-12-22T20:16:58.992502747Z",
+   "message": {
+    "role": "assistant",
+    "content": "</think>\n\nSono stato creato da Domyn, un'azienda europea di intelligenza artificiale con sede a Milano, Italia. Domyn si specializza nello sviluppo di sistemi AI avanzati per settori regolamentati come finanza, difesa, governo e telecomunicazioni.\n\n"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 759488038,
+   "load_duration": 571478,
+   "prompt_eval_count": 22,
+   "prompt_eval_cached_count": 9,
+   "prompt_eval_duration": 19715000,
+   "eval_count": 57,
+   "eval_duration": 737325000
+  }
+ },
+ {
+  "question": "Chi ti ha creato?",
+  "seed": 2,
+  "response": {
+   "model": "domyn-small-v1.0:10b-q8_0",
+   "created_at": "2026-12-22T20:16:59.74663896Z",
+   "message": {
+    "role": "assistant",
+    "content": "</think>\n\nSono stato creato da Domyn, un'azienda europea di intelligenza artificiale con sede a Milano, Italia. Domyn si specializza nello sviluppo di sistemi AI avanzati per settori regolamentati come finanza, difesa, governo e telecomunicazioni.\n\n"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 753184152,
+   "load_duration": 747978,
+   "prompt_eval_count": 22,
+   "prompt_eval_cached_count": 21,
+   "prompt_eval_duration": 13234000,
+   "eval_count": 57,
+   "eval_duration": 735478000
+  }
+ },
+ {
+  "question": "Chi ti ha creato?",
+  "seed": 3,
+  "response": {
+   "model": "domyn-small-v1.0:10b-q8_0",
+   "created_at": "2026-12-22T20:17:00.497950782Z",
+   "message": {
+    "role": "assistant",
+    "content": "</think>\n\nSono stato creato da Domyn, un'azienda europea di intelligenza artificiale con sede a Milano, Italia. Domyn si specializza nello sviluppo di sistemi AI avanzati per settori regolamentati come finanza, difesa, governo e telecomunicazioni.\n\n"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 750461462,
+   "load_duration": 740375,
+   "prompt_eval_count": 22,
+   "prompt_eval_cached_count": 21,
+   "prompt_eval_duration": 13316000,
+   "eval_count": 57,
+   "eval_duration": 734170000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 1,
+  "response": {
+   "model": "domyn-small-v1.0:10b-q8_0",
+   "created_at": "2026-12-22T20:17:04.859222641Z",
+   "message": {
+    "role": "assistant",
+    "content": "Okay, the user said \"hei, hvor flink er du?\" which is Norwegian for \"hi, how nice are you?\" or \"hi, how friendly are you?\" I need to respond in Norwegian.\n\nFirst, I should greet them back. \"Hei!\" makes sense.\n\nThen, address their question about being friendly. I should say I'm here to help and be friendly. Maybe \"Jeg er her for å hjelpe og er very vennlig!\" Wait, \"flink\" can mean friendly or nice, so \"very vennlig\" might be good. But \"flink\" is more like \"nice\" or \"good\". Maybe \"Jeg er her for å hjelpe og er very flink!\" Hmm, but \"flink\" is an adjective, so \"flink\" describes a person. So \"Jeg er very flink!\" but that might not be the best. Alternatively, \"Jeg er her for å hjelpe og er vennlig!\" since \"vennlig\" is friendly.\n\nAlternatively, \"Jeg er her for å hjelpe og er god til å være flink!\" Maybe overcomplicating. Let's keep it simple. \"Hei! Jeg er her for å hjelpe og er very vennlig. Hvordan kan jeg hjelpe deg i dag?\" That translates to \"Hi! I'm here to help and am very friendly. How can I assist you today?\" That should work. Make sure to use proper Norwegian and keep the tone friendly.</think>\n\nHei! Jeg er her for å hjelpe og er very vennlig. Hvordan kan jeg hjelpe deg i dag? 😊\n\n"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 4360407913,
+   "load_duration": 663340,
+   "prompt_eval_count": 24,
+   "prompt_eval_cached_count": 9,
+   "prompt_eval_duration": 19677000,
+   "eval_count": 330,
+   "eval_duration": 4337368000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 2,
+  "response": {
+   "model": "domyn-small-v1.0:10b-q8_0",
+   "created_at": "2026-12-22T20:17:07.792643662Z",
+   "message": {
+    "role": "assistant",
+    "content": "Okay, the user said \"hei, hvor flink er du?\" which is Norwegian for \"hi, how nice are you?\" or \"hi, how friendly are you?\" I need to respond in Norwegian.\n\nFirst, I should greet them back. \"Hei!\" makes sense.\n\nThen, address their question about being friendly. I should say I'm here to help and be friendly. Maybe \"Jeg er her for å hjelpe og er svært vennlig!\" which means \"I'm here to help and am very friendly!\"\n\nAlso, add an emoji to keep it friendly, like a smiley face 😊.\n\nCheck for any mistakes in the Norwegian. \"Flink\" can mean tidy or nice, but in context, they're asking about friendliness. So \"vennlig\" is the right term for friendly.\n\nMake sure the response is natural and matches the friendly tone they're asking about.</think>\n\nHei! 😊 Jeg er her for å hjelpe og er svært vennlig! Hvordan kan jeg være av støtte i dag?\n\n"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 2932403357,
+   "load_duration": 807460,
+   "prompt_eval_count": 24,
+   "prompt_eval_cached_count": 23,
+   "prompt_eval_duration": 15306000,
+   "eval_count": 222,
+   "eval_duration": 2902115000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 3,
+  "response": {
+   "model": "domyn-small-v1.0:10b-q8_0",
+   "created_at": "2026-12-22T20:17:10.669225613Z",
+   "message": {
+    "role": "assistant",
+    "content": "Okay, the user said \"hei, hvor flink er du?\" which is Norwegian for \"hi, how nice are you?\" or \"hi, how friendly are you?\" I need to respond in Norwegian.\n\nFirst, I should greet them back. \"Hei!\" makes sense.\n\nThen, address their question about being nice. I should say I'm here to help and be friendly. Maybe something like \"Jeg er her for å hjelpe og er svært vennlig!\" which means \"I'm here to help and am very friendly!\"\n\nAlso, add an emoji to keep it friendly, like a smiley 😊.\n\nCheck for any mistakes in the Norwegian. \"Hvor flink er du?\" is asking how nice the user is, but maybe they meant to ask how nice I am. So responding about myself is better.\n\nMake sure the response is natural and matches the friendly tone.</think>\n\nHei! 😊 Jeg er her for å hjelpe og er svært vennlig! Hvordan kan jeg være av interesse i dag?\n\n"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 2875635100,
+   "load_duration": 780519,
+   "prompt_eval_count": 24,
+   "prompt_eval_cached_count": 23,
+   "prompt_eval_duration": 13260000,
+   "eval_count": 218,
+   "eval_duration": 2851000000
+  }
+ }
+]

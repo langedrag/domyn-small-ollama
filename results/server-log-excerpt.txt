@@ -1,0 +1,30 @@
+llama_model_loader: - kv  26:                         tokenizer.ggml.pre str              = domyn-small
+print_info: general.name          = Domyn Small v1.0
+llama_context: flash_attn            = enabled
+time=2026-12-22T21:04:08.136+01:00 level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/domyn-small-v1.0:10b-q8_0 selected=go_template renderer="" parser="" go_template="[completion tools thinking]" chat_template="[tools thinking completion]" harmony=null renderer_parser=null
+srv    operator(): got exception: {"error":{"code":500,"message":"tools param requires --jinja flag","type":"server_error"}}
+srv    operator(): got exception: {"error":{"code":500,"message":"tools param requires --jinja flag","type":"server_error"}}
+time=2026-12-22T21:08:33.478+01:00 level=INFO source=llama_server.go:580 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-051ee54e5ac1972d0a0fb46f77a582dd228c2c18b0ec4c2fda562314d174dc31 --port 37575 --host 127.0.0.1 --no-webui --offline -c 32768 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --cache-type-k q8_0 --cache-type-v q8_0 --flash-attn on -b 1024 -ub 1024 --context-shift --keep 4"
+llama_model_loader: - kv   2:                               general.name str              = Domyn Small v1.0
+llama_model_loader: - kv   4:                           general.basename str              = Domyn
+llama_model_loader: - kv   8:                       general.license.link str              = https://www.domyn.com/legal/software-...
+llama_model_loader: - kv  26:                         tokenizer.ggml.pre str              = domyn-small
+print_info: general.name          = Domyn Small v1.0
+llama_context: flash_attn            = enabled
+time=2026-12-22T21:08:36.245+01:00 level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/domyn-trial:gguf selected=gguf_chat_template renderer="" parser="" go_template=null chat_template="[tools thinking completion]" harmony=null renderer_parser=null
+time=2026-12-22T21:14:15.062+01:00 level=INFO source=llama_server.go:580 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-6699d84dd8ddcc2813f59e0eea70f271d2fb2a818297e2a7284baf34d4b1072b --port 45503 --host 127.0.0.1 --no-webui --offline -c 32768 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --cache-type-k q8_0 --cache-type-v q8_0 --flash-attn on -b 1024 -ub 1024 --context-shift --keep 4"
+llama_model_loader: - kv   2:                               general.name str              = Domyn Small v1.0
+llama_model_loader: - kv   4:                           general.basename str              = Domyn
+llama_model_loader: - kv   8:                       general.license.link str              = https://www.domyn.com/legal/software-...
+llama_model_loader: - kv  26:                         tokenizer.ggml.pre str              = domyn-small
+print_info: general.name          = Domyn Small v1.0
+llama_context: flash_attn            = enabled
+time=2026-12-22T21:14:17.041+01:00 level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/domyn-small-v1.0:10b-q4_K_M selected=gguf_chat_template renderer="" parser="" go_template=null chat_template="[tools thinking completion]" harmony=null renderer_parser=null
+time=2026-12-22T21:15:28.680+01:00 level=INFO source=llama_server.go:580 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model /usr/share/ollama/.ollama/models/blobs/sha256-051ee54e5ac1972d0a0fb46f77a582dd228c2c18b0ec4c2fda562314d174dc31 --port 43717 --host 127.0.0.1 --no-webui --offline -c 32768 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --cache-type-k q8_0 --cache-type-v q8_0 --flash-attn on -b 512 -ub 512 --context-shift --keep 4"
+llama_model_loader: - kv   2:                               general.name str              = Domyn Small v1.0
+llama_model_loader: - kv   4:                           general.basename str              = Domyn
+llama_model_loader: - kv   8:                       general.license.link str              = https://www.domyn.com/legal/software-...
+llama_model_loader: - kv  26:                         tokenizer.ggml.pre str              = domyn-small
+print_info: general.name          = Domyn Small v1.0
+llama_context: flash_attn            = enabled
+time=2026-12-22T21:15:31.221+01:00 level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/domyn-small-v1.0:10b-q8_0 selected=gguf_chat_template renderer="" parser="" go_template=null chat_template="[tools thinking completion]" harmony=null renderer_parser=null

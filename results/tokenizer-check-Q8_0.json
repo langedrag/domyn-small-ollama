@@ -1,0 +1,750 @@
+{
+ "texts": 124,
+ "mismatches": 0,
+ "results": [
+  {
+   "text": "Hello, world! How are you today?",
+   "ok": true,
+   "hf": 9,
+   "gguf": 9
+  },
+  {
+   "text": "Hyvää huomenta! Mitä kuuluu?",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "Grüß Gott, wie geht's? Straße, Größe, Äpfel.",
+   "ok": true,
+   "hf": 17,
+   "gguf": 17
+  },
+  {
+   "text": "Où est la bibliothèque ? C'est à côté de l'école.",
+   "ok": true,
+   "hf": 15,
+   "gguf": 15
+  },
+  {
+   "text": "Zażółć gęślą jaźń. Dzień dobry!",
+   "ok": true,
+   "hf": 13,
+   "gguf": 13
+  },
+  {
+   "text": "Hei! Hvordan går det? Blåbærsyltetøy.",
+   "ok": true,
+   "hf": 13,
+   "gguf": 13
+  },
+  {
+   "text": "Καλημέρα, τι κάνεις;",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "Добрий день! Як справи?",
+   "ok": true,
+   "hf": 7,
+   "gguf": 7
+  },
+  {
+   "text": "Bună ziua, ce mai faci?",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "def f(x):\n    return x  *  2\n\n\n\tif   x:\n\t\tpass",
+   "ok": true,
+   "hf": 25,
+   "gguf": 25
+  },
+  {
+   "text": "a  b   c    d     e      f       g        h",
+   "ok": true,
+   "hf": 15,
+   "gguf": 15
+  },
+  {
+   "text": "   leading spaces and trailing   ",
+   "ok": true,
+   "hf": 6,
+   "gguf": 6
+  },
+  {
+   "text": "1234567890 3.14159 1e-9 0x1F",
+   "ok": true,
+   "hf": 29,
+   "gguf": 29
+  },
+  {
+   "text": "emoji 🙂🚀 and CJK 中文 日本語",
+   "ok": true,
+   "hf": 13,
+   "gguf": 13
+  },
+  {
+   "text": "Buongiorno! Come stai? Perché è così città più bella.",
+   "ok": true,
+   "hf": 12,
+   "gguf": 12
+  },
+  {
+   "text": "<extra_id_0>System\nthinking off\n<extra_id_1>User\nCiao!\n<extra_id_1>Assistant\n<think>\n</think>\n\nCiao!\n",
+   "ok": true,
+   "hf": 29,
+   "gguf": 29
+  },
+  {
+   "text": "<extra_id_1>Assistant\n<tool_call>\n{\"name\": \"f\", \"arguments\": {}}\n</tool_call>\n",
+   "ok": true,
+   "hf": 27,
+   "gguf": 27
+  },
+  {
+   "text": "---\nlibrary_name: transformers\nlicense: other\nlicense_name: mit\nlicense_link: https://www.domyn.com/legal/software-licenses/domyn-small\npipeline_tag: text-generation\nlanguage:\n- en\n- it\n- es\n- fr\n- de",
+   "ok": true,
+   "hf": 95,
+   "gguf": 95
+  },
+  {
+   "text": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cdn.prod.website-files.com/682dcb35e7fd7a313cae803a/6835cb0fb6bd22a7cba7d645_domyn-logo-payoff-primary-w",
+   "ok": true,
+   "hf": 186,
+   "gguf": 186
+  },
+  {
+   "text": "# Domyn Small",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "Domyn Small is a 10B-parameter open-weight reasoning model designed for resource-constrained, agentic, and fine-tunable deployments. It pairs a dual-mode (thinking on/off) inference design with groupe",
+   "ok": true,
+   "hf": 126,
+   "gguf": 126
+  },
+  {
+   "text": "Fine-tune Domyn Small to your domain to unlock its real power and to retain full ownership and control over the resulting model.",
+   "ok": true,
+   "hf": 26,
+   "gguf": 26
+  },
+  {
+   "text": "## Highlights",
+   "ok": true,
+   "hf": 2,
+   "gguf": 2
+  },
+  {
+   "text": "- **Token-efficient reasoning** — ~32% of Qwen3.5-9B's reasoning-token budget and ~35% of OLMo-3-7B-Think's at comparable accuracy on several reasoning tasks ([Token Efficiency](#token-efficiency)).\n-",
+   "ok": true,
+   "hf": 241,
+   "gguf": 241
+  },
+  {
+   "text": "## Model Overview",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "- **Developed by**: Domyn S.p.A.\n- **Version**: 1.0\n- **Released and last updated on**: May 2026\n- **Input / Output**: Text-only / Text-only\n- **Model size**: ~10B parameters\n- **Attention**: Grouped-",
+   "ok": true,
+   "hf": 238,
+   "gguf": 238
+  },
+  {
+   "text": "A full architecture and training-recipe specification is available in the Domyn Small technical report.",
+   "ok": true,
+   "hf": 18,
+   "gguf": 18
+  },
+  {
+   "text": "## Quickstart",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "```python\nfrom openai import OpenAI",
+   "ok": true,
+   "hf": 9,
+   "gguf": 9
+  },
+  {
+   "text": "client = OpenAI(\n    base_url=\"http://<your-vllm-host>/v1\",\n    api_key=\"none\",\n)",
+   "ok": true,
+   "hf": 35,
+   "gguf": 35
+  },
+  {
+   "text": "response = client.chat.completions.create(\n    model=\"domyn/Domyn-Small-v1.0\",\n    messages=[\n        {\"role\": \"system\", \"content\": \"You are Domyn Small, a helpful assistant.\"},\n        {\"role\": \"user",
+   "ok": true,
+   "hf": 95,
+   "gguf": 95
+  },
+  {
+   "text": "## Deployment",
+   "ok": true,
+   "hf": 2,
+   "gguf": 2
+  },
+  {
+   "text": "> We recommend **vLLM ≥ 0.9.2** for all the snippets below.",
+   "ok": true,
+   "hf": 21,
+   "gguf": 21
+  },
+  {
+   "text": "### vLLM — Basic",
+   "ok": true,
+   "hf": 6,
+   "gguf": 6
+  },
+  {
+   "text": "```bash\nvllm serve domyn/Domyn-Small-v1.0 \\\n    --tensor-parallel-size 1 \\\n    --dtype bfloat16 \\\n    --max-model-len 32768 \\\n    --max-num-seqs 256 \\\n    --gpu-memory-utilization 0.9\n```",
+   "ok": true,
+   "hf": 85,
+   "gguf": 85
+  },
+  {
+   "text": "### vLLM — With Reasoning Parsing",
+   "ok": true,
+   "hf": 9,
+   "gguf": 9
+  },
+  {
+   "text": "To have vLLM automatically extract the model's `<think>` blocks and expose them as a structured `reasoning_content` field, add a reasoning-parser flag. Which flag to use depends on your vLLM version.",
+   "ok": true,
+   "hf": 48,
+   "gguf": 48
+  },
+  {
+   "text": "**vLLM < 0.21.0** — Domyn Small emits the same `<think>…</think>` format as OLMo 3, and earlier vLLM releases work with the OLMo 3 parser directly:",
+   "ok": true,
+   "hf": 50,
+   "gguf": 50
+  },
+  {
+   "text": "```bash\nvllm serve domyn/Domyn-Small-v1.0 \\\n    --tensor-parallel-size 1 \\\n    --dtype bfloat16 \\\n    --max-model-len 32768 \\\n    --max-num-seqs 256 \\\n    --gpu-memory-utilization 0.9 \\\n    --reasonin",
+   "ok": true,
+   "hf": 96,
+   "gguf": 96
+  },
+  {
+   "text": "**vLLM ≥ 0.21.0 (recommended)** — use the Domyn-specific parser plugin shipped with this checkpoint (`reasoning_parser_plugin.py`). It reads the per-request `enable_thinking` flag (or the `thinking on",
+   "ok": true,
+   "hf": 87,
+   "gguf": 87
+  },
+  {
+   "text": "```bash\nvllm serve domyn/Domyn-Small-v1.0 \\\n    --tensor-parallel-size 1 \\\n    --dtype bfloat16 \\\n    --max-model-len 32768 \\\n    --max-num-seqs 256 \\\n    --gpu-memory-utilization 0.9 \\\n    --reasonin",
+   "ok": true,
+   "hf": 119,
+   "gguf": 119
+  },
+  {
+   "text": "Replace `/path/to/` with the actual path to the plugin file bundled with the checkpoint. The parser name `think_block` is the registration string declared inside the plugin and must match exactly.",
+   "ok": true,
+   "hf": 40,
+   "gguf": 40
+  },
+  {
+   "text": "### vLLM — Extended Context with YaRN",
+   "ok": true,
+   "hf": 10,
+   "gguf": 10
+  },
+  {
+   "text": "> YaRN scaling may impact model quality on inputs shorter than 32k. Enable it only when you actually need contexts beyond the native 32,768-token window.",
+   "ok": true,
+   "hf": 39,
+   "gguf": 39
+  },
+  {
+   "text": "```bash\nvllm serve domyn/Domyn-Small-v1.0 \\\n    --tensor-parallel-size 1 \\\n    --dtype bfloat16 \\\n    # vLLM < 0.12.0\n    --rope-scaling '{\"rope_type\": \"yarn\", \"factor\": 4, \"original_max_position_embe",
+   "ok": true,
+   "hf": 173,
+   "gguf": 173
+  },
+  {
+   "text": "### vLLM — With Tool Calling",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "Tool calling requires three extra flags and the bundled plugin files (shipped with this model checkpoint):",
+   "ok": true,
+   "hf": 19,
+   "gguf": 19
+  },
+  {
+   "text": "```bash\nvllm serve domyn/Domyn-Small-v1.0 \\\n    --tensor-parallel-size 1 \\\n    --dtype bfloat16 \\\n    --max-model-len 32768 \\\n    --max-num-seqs 256 \\\n    --gpu-memory-utilization 0.9 \\\n    --enable-a",
+   "ok": true,
+   "hf": 149,
+   "gguf": 149
+  },
+  {
+   "text": "Replace `/path/to/` with the actual paths to the files bundled with the checkpoint.",
+   "ok": true,
+   "hf": 18,
+   "gguf": 18
+  },
+  {
+   "text": "### Transformers",
+   "ok": true,
+   "hf": 2,
+   "gguf": 2
+  },
+  {
+   "text": "```python\nimport torch\nfrom transformers import AutoModelForCausalLM, AutoTokenizer",
+   "ok": true,
+   "hf": 19,
+   "gguf": 19
+  },
+  {
+   "text": "model_id = \"domyn/Domyn-Small-v1.0\"\ntokenizer = AutoTokenizer.from_pretrained(model_id)\nmodel = AutoModelForCausalLM.from_pretrained(\n    model_id, dtype=torch.bfloat16, device_map=\"auto\"\n)",
+   "ok": true,
+   "hf": 73,
+   "gguf": 73
+  },
+  {
+   "text": "messages = [\n    {\n        \"role\": \"system\",\n        \"content\": \"You are Domyn Small, a helpful assistant. thinking on\",\n    },\n    {\"role\": \"user\", \"content\": \"Solve step by step: what is 17 × 24?\"},",
+   "ok": true,
+   "hf": 67,
+   "gguf": 67
+  },
+  {
+   "text": "inputs = tokenizer.apply_chat_template(\n    messages, tokenize=True, add_generation_prompt=True, return_tensors=\"pt\"\n)",
+   "ok": true,
+   "hf": 37,
+   "gguf": 37
+  },
+  {
+   "text": "outputs = model.generate(**inputs, max_new_tokens=128)\nprint(\n    tokenizer.decode(\n        outputs[0][inputs[\"input_ids\"].shape[-1] :], skip_special_tokens=True\n    )\n)\n```",
+   "ok": true,
+   "hf": 61,
+   "gguf": 61
+  },
+  {
+   "text": "## Thinking Mode",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "Domyn Small supports chain-of-thought reasoning controlled by a directive in the system prompt:",
+   "ok": true,
+   "hf": 19,
+   "gguf": 19
+  },
+  {
+   "text": "- **Thinking off** (default): omit the directive, or include `thinking off`.\n- **Thinking on**: append `thinking on` to your system prompt.",
+   "ok": true,
+   "hf": 34,
+   "gguf": 34
+  },
+  {
+   "text": "```python\nmessages = [\n    {\n        \"role\": \"system\",\n        \"content\": \"You are Domyn Small, a helpful assistant. thinking on\",\n    },\n    {\"role\": \"user\", \"content\": \"Solve step by step: what is 1",
+   "ok": true,
+   "hf": 72,
+   "gguf": 72
+  },
+  {
+   "text": "When thinking is on, the model emits its reasoning inside `<think>…</think>` tags before the final answer.",
+   "ok": true,
+   "hf": 24,
+   "gguf": 24
+  },
+  {
+   "text": "Alternatively, you can control reasoning by passing `enable_thinking` as an extra request parameter. This has the same effect as adding `thinking on` to the system prompt. Because `enable_thinking` is",
+   "ok": true,
+   "hf": 73,
+   "gguf": 73
+  },
+  {
+   "text": "```python\nresponse = client.chat.completions.create(\n    model=\"domyn/Domyn-Small-v1.0\",\n    messages=[\n        {\"role\": \"user\", \"content\": \"Solve step by step: what is 17 × 24?\"},\n    ],\n    extra_bo",
+   "ok": true,
+   "hf": 90,
+   "gguf": 90
+  },
+  {
+   "text": "### Recommended Sampling Parameters",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "| Mode | temperature | top_p | top_k | min_p |\n|------|-------------|-------|-------|-------|\n| Thinking **off** | 0.1 | 0.95 | 50 | 0.1 |\n| Thinking **on**  | 0.6 | 0.90 | 25 | 0.1 |",
+   "ok": true,
+   "hf": 84,
+   "gguf": 84
+  },
+  {
+   "text": "> Do **not** use greedy decoding in thinking mode — it degrades reasoning quality and may cause repetition.",
+   "ok": true,
+   "hf": 21,
+   "gguf": 21
+  },
+  {
+   "text": "## Tool Calling",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "### How It Works",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "Domyn Small has been trained to call functions using `<tool_call>` XML tags. The chat template handles tool formatting automatically: **you do not need to write tool instructions in your system prompt",
+   "ok": true,
+   "hf": 40,
+   "gguf": 40
+  },
+  {
+   "text": "When you pass a `tools` list to the API, the chat template prepends a structured tool-instruction block to the system prompt automatically. Your own system message (for persona or context) is appended",
+   "ok": true,
+   "hf": 53,
+   "gguf": 53
+  },
+  {
+   "text": "```\n<auto-generated tool instruction containing the tools JSON>\n<your system message>\nthinking on/off\n```",
+   "ok": true,
+   "hf": 26,
+   "gguf": 26
+  },
+  {
+   "text": "This means your system prompt stays clean — just describe the assistant's persona or context.",
+   "ok": true,
+   "hf": 18,
+   "gguf": 18
+  },
+  {
+   "text": "### Python Example",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "```python\nfrom openai import OpenAI",
+   "ok": true,
+   "hf": 9,
+   "gguf": 9
+  },
+  {
+   "text": "client = OpenAI(\n    base_url=\"http://<your-vllm-host>/v1\",\n    api_key=\"none\",\n)",
+   "ok": true,
+   "hf": 35,
+   "gguf": 35
+  },
+  {
+   "text": "tools = [\n    {\n        \"type\": \"function\",\n        \"function\": {\n            \"name\": \"get_weather_forecast\",\n            \"description\": \"Get the weather forecast for a location on a given date.\",\n   ",
+   "ok": true,
+   "hf": 151,
+   "gguf": 151
+  },
+  {
+   "text": "response = client.chat.completions.create(\n    model=\"domyn/Domyn-Small-v1.0\",\n    messages=[\n        {\"role\": \"system\", \"content\": \"You are Domyn Small, a helpful assistant.\"},\n        {\"role\": \"user",
+   "ok": true,
+   "hf": 97,
+   "gguf": 97
+  },
+  {
+   "text": "choice = response.choices[0]\nif choice.finish_reason == \"tool_calls\":\n    for tc in choice.message.tool_calls:\n        print(f\"Function: {tc.function.name}\")\n        print(f\"Arguments: {tc.function.ar",
+   "ok": true,
+   "hf": 66,
+   "gguf": 66
+  },
+  {
+   "text": "## Evaluations",
+   "ok": true,
+   "hf": 2,
+   "gguf": 2
+  },
+  {
+   "text": "Domyn Small is evaluated against four peer models in the 7–10B parameter class: **Qwen3.5-9B**, **OLMo-3-7B-Think**, **Llama-3.1-Nemotron-Nano-8B-v1**, and **Ministral-3-8B-Reasoning**. All scores are",
+   "ok": true,
+   "hf": 113,
+   "gguf": 113
+  },
+  {
+   "text": "| Category | Benchmark | Domyn Small | Qwen3.5-9B | OLMo-3-7B-Think | Nemotron-Nano | Ministral-3-8B |\n|---|---|---|---|---|---|---|\n| Reasoning          | MATH-500              | **93.2**      | 97.4",
+   "ok": true,
+   "hf": 748,
+   "gguf": 748
+  },
+  {
+   "text": "Domyn Small attains its single-turn BFCL results at ~280 mean tokens per problem against ~590 for Qwen3.5-9B and ~2,429 for OLMo-3-7B-Think — the best accuracy-per-token tool-calling profile in the pe",
+   "ok": true,
+   "hf": 119,
+   "gguf": 119
+  },
+  {
+   "text": "## Token Efficiency",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "The table below compares mean generated tokens per problem (thinking on, lower is better) against the strongest accuracy peer in the set, Qwen3.5-9B. Grand means weight each benchmark by its problem c",
+   "ok": true,
+   "hf": 45,
+   "gguf": 45
+  },
+  {
+   "text": "| Category | Benchmark | Domyn Small | Qwen3.5-9B |\n|---|---|---|---|\n| Reasoning         | MATH-500       | **2,261** | 7,614  |\n|                   | AIME 2025      | **5,190** | 18,668 |\n|         ",
+   "ok": true,
+   "hf": 365,
+   "gguf": 365
+  },
+  {
+   "text": "On the reasoning suite Domyn Small produces approximately **32% of Qwen3.5-9B's** token budget — a 3.1× saving at comparable accuracy on several benchmarks.",
+   "ok": true,
+   "hf": 42,
+   "gguf": 42
+  },
+  {
+   "text": "## Dual-Mode Comparison (Thinking ON vs. OFF)",
+   "ok": true,
+   "hf": 12,
+   "gguf": 12
+  },
+  {
+   "text": "Effect of the reasoning toggle on Domyn Small. Same evaluation harness; thinking-on AIME 2025 is reported as avg@48, other thinking-on entries are single-pass.",
+   "ok": true,
+   "hf": 42,
+   "gguf": 42
+  },
+  {
+   "text": "| Benchmark | Thinking off | Thinking on | Δ |\n|---|---|---|---|\n| MATH-500 | 91.4 | 93.2 | +1.8 |\n| AIME 2025 | 31.0 | 35.7 | +4.7 |\n| LiveCodeBench | 33.8 | 55.0 | +21.2 |\n| MBPP | 54.6 | 76.8 | +22",
+   "ok": true,
+   "hf": 237,
+   "gguf": 237
+  },
+  {
+   "text": "The toggle helps most when the bottleneck is multi-step search or program synthesis (code, science reasoning, multilingual math); it helps least when the bottleneck is recall or format compliance.",
+   "ok": true,
+   "hf": 36,
+   "gguf": 36
+  },
+  {
+   "text": "## Supervised Fine-Tuning Data Mix",
+   "ok": true,
+   "hf": 9,
+   "gguf": 9
+  },
+  {
+   "text": "Our supervised fine-tuning (SFT) data mix is built from a diverse collection of openly licensed datasets spanning general instruction following, reasoning, mathematics, coding, scientific question ans",
+   "ok": true,
+   "hf": 48,
+   "gguf": 48
+  },
+  {
+   "text": "- [Agent-Ark/Toucan-1.5M](https://huggingface.co/Agent-Ark/Toucan-1.5M)\n- [huggingface/smoltalk2](https://huggingface.co/huggingface/smoltalk2)\n- [glaiveai/glaive-function-calling-v2](https://huggingf",
+   "ok": true,
+   "hf": 312,
+   "gguf": 312
+  },
+  {
+   "text": "These datasets are distributed under permissive open licenses (e.g., MIT, Apache-2.0, CC BY, CDLA-Permissive-2.0, or equivalent), enabling their use in commercial model training. The examples above ar",
+   "ok": true,
+   "hf": 65,
+   "gguf": 65
+  },
+  {
+   "text": "## Intended Uses",
+   "ok": true,
+   "hf": 3,
+   "gguf": 3
+  },
+  {
+   "text": "### Primary Use Cases",
+   "ok": true,
+   "hf": 4,
+   "gguf": 4
+  },
+  {
+   "text": "Domyn Small is intended for commercial and research use in multiple languages:",
+   "ok": true,
+   "hf": 14,
+   "gguf": 14
+  },
+  {
+   "text": "- Regulated-industry use cases in **resource-constrained environments** that need reduced computational cost and faster response times in production.\n- **Fine-tuning to any desired domain knowledge** ",
+   "ok": true,
+   "hf": 84,
+   "gguf": 84
+  },
+  {
+   "text": "### Out-of-Scope Use Cases",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "Domyn Small is not specifically designed or evaluated for all downstream purposes. As with any language model, developers should carefully evaluate accuracy, safety, and fairness before applying it to",
+   "ok": true,
+   "hf": 74,
+   "gguf": 74
+  },
+  {
+   "text": "\n## EU AI Act Compliance",
+   "ok": true,
+   "hf": 7,
+   "gguf": 7
+  },
+  {
+   "text": "Domyn Small is released as a general-purpose AI (GPAI) model under the EU AI Act. Article 53 transparency obligations are discharged via this model card, the Domyn Small technical report (architecture",
+   "ok": true,
+   "hf": 99,
+   "gguf": 99
+  },
+  {
+   "text": "To uphold data-subject rights and comply with the AI Act and EU copyright framework, we operate an opt-out procedure for rights holders. Anyone who believes their copyrighted material was inadvertentl",
+   "ok": true,
+   "hf": 63,
+   "gguf": 63
+  },
+  {
+   "text": "## Citation",
+   "ok": true,
+   "hf": 2,
+   "gguf": 2
+  },
+  {
+   "text": "If you find this work valuable, please consider citing it:",
+   "ok": true,
+   "hf": 12,
+   "gguf": 12
+  },
+  {
+   "text": "```bibtex\n@misc{angarano2026domynsmalleuropean10breasoning,\n  title={Domyn-Small: A European 10B Reasoning Language Model}, \n  author={Simone Angarano and Francesco Bertolotti and Federico D'Ambrosio ",
+   "ok": true,
+   "hf": 166,
+   "gguf": 166
+  },
+  {
+   "text": "## Contacts",
+   "ok": true,
+   "hf": 2,
+   "gguf": 2
+  },
+  {
+   "text": "- For general inquiries about Domyn Small, please contact: `models@domyn.com`\n- For copyright-related complaints, please contact: `copyright@domyn.com`",
+   "ok": true,
+   "hf": 39,
+   "gguf": 39
+  },
+  {
+   "text": "*Affected rightsholders and their authorised representatives, including collective management organisations, may submit sufficiently precise and adequately substantiated complaints electronically conc",
+   "ok": true,
+   "hf": 104,
+   "gguf": 104
+  },
+  {
+   "text": "{#- This template extends the base model template to support tool calling.\n    Tools are injected into the system prompt using <tools> XML tags.\n    Tool calls use <tool_call> XML tags, tool responses",
+   "ok": true,
+   "hf": 54,
+   "gguf": 54
+  },
+  {
+   "text": "    Handles all combinations:\n    1. tools + user system message   → single system block: tool instructions + user content\n    2. tools + NO system message     → single synthetic system block with too",
+   "ok": true,
+   "hf": 77,
+   "gguf": 77
+  },
+  {
+   "text": "    Thinking mode: if any system message contains \"thinking on\", all system\n    blocks end with \"thinking on\" and the generation prompt emits an open <think>.\n    Otherwise \"thinking off\" is used and ",
+   "ok": true,
+   "hf": 53,
+   "gguf": 53
+  },
+  {
+   "text": "    \"thinking on\" / \"thinking off\" is stripped from user system content and\n    re-appended as the final line of the system block to keep it consistent.\n-#}\n{%- set loop_messages = messages %}\n{%- set",
+   "ok": true,
+   "hf": 82,
+   "gguf": 82
+  },
+  {
+   "text": "{#- ===== Method A: Check kwarg ===== -#}\n{%- if enable_thinking is defined and enable_thinking %}\n{%- set ns.thinking = true %}\n{%- endif %}",
+   "ok": true,
+   "hf": 43,
+   "gguf": 43
+  },
+  {
+   "text": "{#- ===== PASS 1: Scan messages to detect thinking mode and system presence ===== -#}\n{%- for message in loop_messages %}\n{%- if message['role'] == 'system' %}\n{%- set ns.has_system = true %}\n{%- if '",
+   "ok": true,
+   "hf": 95,
+   "gguf": 95
+  },
+  {
+   "text": "{#- ===== Build tool instruction block if tools provided ===== -#}\n{%- if tools is defined and tools is not none and tools | length > 0 %}\n{%- set ns.has_tools = true %}\n{%- set tool_instruction %}\nYo",
+   "ok": true,
+   "hf": 200,
+   "gguf": 200
+  },
+  {
+   "text": "{#- ===== Thinking mode suffix — appended to every system block ===== -#}\n{%- set thinking_suffix = \"thinking on\" if ns.thinking else \"thinking off\" %}",
+   "ok": true,
+   "hf": 39,
+   "gguf": 39
+  },
+  {
+   "text": "{#- ===== SYNTHETIC SYSTEM BLOCK (only if NO system messages in conversation) ===== -#}\n{%- if not ns.has_system %}\n{%- if ns.has_tools %}\n{{- '<extra_id_0>System\\n' }}\n{{- tool_instruction + '\\n\\n' }",
+   "ok": true,
+   "hf": 126,
+   "gguf": 126
+  },
+  {
+   "text": "{#- ===== PASS 2: Render messages ===== -#}\n{%- for message in loop_messages %}",
+   "ok": true,
+   "hf": 24,
+   "gguf": 24
+  },
+  {
+   "text": "{#- ---- SYSTEM MESSAGE ---- -#}\n{%- if message['role'] == 'system' %}\n{#- Strip thinking directives from the content — we handle them via thinking_suffix -#}\n{%- set clean_content = message['content'",
+   "ok": true,
+   "hf": 156,
+   "gguf": 156
+  },
+  {
+   "text": "{#- ---- USER MESSAGE ---- -#}\n{%- elif message['role'] == 'user' %}\n{{- '<extra_id_1>User\\n' }}\n{{- message['content'] + '\\n' }}",
+   "ok": true,
+   "hf": 45,
+   "gguf": 45
+  },
+  {
+   "text": "{#- ---- ASSISTANT MESSAGE ---- -#}\n{%- elif message['role'] == 'assistant' %}\n{%- if message.tool_calls is defined and message.tool_calls | length > 0 %}\n{{- '<extra_id_1>Assistant\\n' }}\n{%- for tool",
+   "ok": true,
+   "hf": 163,
+   "gguf": 163
+  },
+  {
+   "text": "{#- ---- TOOL RESPONSE MESSAGE ---- -#}\n{%- elif message['role'] == 'tool' %}\n{{- '<extra_id_1>User\\n' }}\n{{- '<tool_response>\\n' }}\n{{- message['content'] + '\\n' }}\n{{- '</tool_response>\\n' }}",
+   "ok": true,
+   "hf": 70,
+   "gguf": 70
+  },
+  {
+   "text": "{%- endif %}\n{%- endfor %}",
+   "ok": true,
+   "hf": 9,
+   "gguf": 9
+  },
+  {
+   "text": "{#- ===== Generation prompt ===== -#}\n{%- if add_generation_prompt %}\n{{- '<extra_id_1>Assistant\\n' }}\n{%- if ns.thinking %}\n{{- '<think>\\n' }}\n{%- else %}\n{{- '<think>\\n</think>\\n\\n' }}\n{%- endif %}\n",
+   "ok": true,
+   "hf": 78,
+   "gguf": 78
+  }
+ ]
+}

@@ -1,6 +1,9 @@
 FROM @GGUF@
 
-# No TEMPLATE: Ollama renders prompts from the GGUF's chat template (the model's own chat_template.jinja).
+# No TEMPLATE: Ollama 0.40.25 renders the prompt in its llama-server runner from the GGUF's chat template, the model's
+# chat_template.jinja (scripts/render_check.py), and llama.cpp parses the tool calls, also the Python-dict ones the model
+# often writes ({'name': ...}). Ollama's own Go-template parser takes JSON only and drops those. llama.cpp reads this
+# template as not thinking, so with thinking on the reasoning stays in the answer, before a </think> (README).
 # No stop parameter: the end token <extra_id_1> is the GGUF's end-of-sequence token.
 
 PARAMETER num_ctx 32768

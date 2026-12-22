@@ -8,20 +8,22 @@ on/off) reasoning model with tool calls, optimised for English, Italian, Spanish
 
 ## Status
 
-Building: inputs pinned (README, Inputs); build, tests and README results to come.
+Built and tested 2026-12-22 (README); local only: not on GitHub or ollama.com until the maintainer's go.
 
 ## What needs care
 
 - **Thinking is switched in the prompt text**: "thinking on" in a system message, or the template's
-  `enable_thinking`; otherwise the template closes an empty `<think></think>`. `<think>` is plain text, not a token.
-  Test both ways in, and Ollama's `think`.
+  `enable_thinking` (Ollama's `think`); otherwise the template closes an empty `<think></think>`. `<think>` is plain
+  text, not a token.
 - **The end token is the turn marker**: `<extra_id_1>` (id 5) ends a turn and opens the next one.
 - **`<extra_id_0>` (the System marker) is an added token but not special**: the tokenizer check has it in a sample.
 - **No `tokenizer.model`**: llama.cpp converts the BPE `tokenizer.json` with the pre-tokenizer `domyn-small`
   (llama.cpp pull request 23343, in v1.2.0); the runtime must know that name too.
 - **48 heads × 128 ≠ 4096 hidden**: the converter uses `head_dim` for the rope dimension (64, partial rotary 0.5);
   the header check holds it.
-- **Tool calls** use `<tool_call>` JSON in the reply; check Ollama parses them into `tool_calls`.
+- **Tool calls** use `<tool_call>` in the reply, mostly as a Python dict (`{'name': ...}`), not JSON. Ollama's
+  Go-template parser drops those; llama.cpp's parses them. So no `TEMPLATE` in the Modelfile: the GGUF's template
+  runs, and llama.cpp reads it as not thinking, so with `think` on the reasoning stays in `content` before a `</think>`.
 
 ## Rules
 
