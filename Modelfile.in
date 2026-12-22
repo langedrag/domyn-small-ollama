@@ -1,0 +1,18 @@
+FROM @GGUF@
+
+# No TEMPLATE: Ollama renders prompts from the GGUF's chat template (the model's own chat_template.jinja).
+# No stop parameter: the end token <extra_id_1> is the GGUF's end-of-sequence token.
+
+PARAMETER num_ctx 32768
+
+# The card's recommended sampling for thinking off, the template's default. Thinking on: temperature 0.6, top_p 0.90,
+# top_k 25, min_p 0.1, and no greedy decoding (README, Before you use it).
+PARAMETER temperature 0.1
+PARAMETER top_p 0.95
+PARAMETER top_k 50
+PARAMETER min_p 0.1
+
+# Two LICENSE layers: this notice of changes, then the model's licence text (the MIT notice it asks to keep),
+# appended from MODEL-LICENSE by scripts/build.sh.
+LICENSE """Model: domyn/Domyn-Small-v1.0 by Domyn S.p.A., MIT License (License Agreement for Domyn Small). Unofficial; not affiliated with or endorsed by Domyn.
+Changes: weights converted from safetensors to GGUF and quantized with llama.cpp. No retraining."""
