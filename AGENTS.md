@@ -8,7 +8,7 @@ on/off) reasoning model with tool calls, optimised for English, Italian, Spanish
 
 ## Status
 
-Built and tested 2026-12-22 (README); local only: not on GitHub or ollama.com until the maintainer's go.
+Built and tested 2026-12-22 (README); on GitHub since 2026-12-23; not on ollama.com until the maintainer's go.
 
 ## What needs care
 
